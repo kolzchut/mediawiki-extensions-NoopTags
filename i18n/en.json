@@ -1,0 +1,8 @@
+{
+	"@metadata": {
+		"authors": [
+			"Dror S. [FFS]"
+		]
+	},
+	"nooptags-desc": "Makes configured tags and parser functions render nothing, for sites or modes where the extension that provides them is not loaded"
+}
